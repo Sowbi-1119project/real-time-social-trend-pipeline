@@ -1,0 +1,4 @@
+kafka-python
+streamlit
+pandas
+apache-airflow

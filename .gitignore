@@ -1,0 +1,6 @@
+venv/
+airflow_home/
+__pycache__/
+*.db
+*.log
+trend_summary_report.txt
